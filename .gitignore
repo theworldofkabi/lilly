@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+*.part.mp4
+.vercel/
